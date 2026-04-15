@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all premium property listings at GreenLeaf Properties. Filter by type, price, and location to find your perfect home.">
+  <title>Properties — GreenLeaf Properties</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏡</div>
+        <div class="nav-logo-text">Green<span>Leaf</span></div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="properties.html" class="active">Properties</a>
+        <a href="property-detail.html">Listing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Get Started</a>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb-list">
+        <a href="index.html">Home</a>
+        <span class="separator">›</span>
+        <span class="current">Properties</span>
+      </div>
+      <div class="page-header-content">
+        <div>
+          <h1 class="section-title" style="margin-bottom:8px;">All Properties</h1>
+          <p class="section-subtitle">Browse our complete collection of premium properties.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Properties Section -->
+  <section class="section" style="padding-top:40px;">
+    <div class="container">
+      <!-- Filters -->
+      <div class="filters-bar">
+        <select class="filter-select" id="filterType">
+          <option>All Types</option>
+          <option>House</option>
+          <option>Apartment</option>
+          <option>Villa</option>
+          <option>Penthouse</option>
+          <option>Townhouse</option>
+          <option>Cottage</option>
+        </select>
+        <select class="filter-select" id="filterPrice">
+          <option>Any Price</option>
+          <option>Under $300K</option>
+          <option>$300K - $600K</option>
+          <option>$600K - $1M</option>
+          <option>$1M - $3M</option>
+          <option>$3M+</option>
+        </select>
+        <select class="filter-select" id="filterBeds">
+          <option>Any Beds</option>
+          <option>1+ Beds</option>
+          <option>2+ Beds</option>
+          <option>3+ Beds</option>
+          <option>4+ Beds</option>
+        </select>
+        <select class="filter-select" id="filterStatus">
+          <option>All Status</option>
+          <option>For Sale</option>
+          <option>For Rent</option>
+        </select>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="properties-toolbar">
+        <div class="properties-count">
+          Showing <span>6</span> of <span>24</span> properties
+        </div>
+        <div class="view-toggle">
+          <button class="view-btn active" id="gridView" title="Grid View">⊞</button>
+          <button class="view-btn" id="listView" title="List View">☰</button>
+        </div>
+      </div>
+
+      <!-- Property Grid -->
+      <div class="property-grid" id="propertyGrid">
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/penthouse.png" alt="Skyline Penthouse">
+            <span class="property-badge badge-sale">For Sale</span>
+            <div class="property-price">
+              <div class="property-price-value">$1,250,000</div>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Skyline Penthouse Suite</h3>
+            <div class="property-card-location">📍 450 City Tower, Downtown</div>
+            <p class="property-card-description" style="display:none;">Stunning penthouse with panoramic city views, floor-to-ceiling windows, and premium finishes throughout.</p>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 3 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 2 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 2,400 sqft</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/villa.png" alt="Mediterranean Villa">
+            <span class="property-badge badge-featured">Featured</span>
+            <div class="property-price">
+              <div class="property-price-value">$2,850,000</div>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Mediterranean Luxury Villa</h3>
+            <div class="property-card-location">📍 78 Sunset Drive, Hillside</div>
+            <p class="property-card-description" style="display:none;">Expansive Mediterranean villa with pool, terraces, and lush gardens overlooking the valley.</p>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 5 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 4 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 5,200 sqft</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/modern-apt.png" alt="Modern Apartment">
+            <span class="property-badge badge-rent">For Rent</span>
+            <div class="property-price">
+              <div class="property-price-value">$3,200</div>
+              <span class="property-price-period">/month</span>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Modern City Apartment</h3>
+            <div class="property-card-location">📍 12 Park Avenue, Central</div>
+            <p class="property-card-description" style="display:none;">Contemporary apartment with open-plan living, premium appliances, and stunning skyline views.</p>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 2 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 2 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 1,100 sqft</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/cottage.png" alt="Country Cottage">
+            <span class="property-badge badge-sale">For Sale</span>
+            <div class="property-price">
+              <div class="property-price-value">$485,000</div>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Charming Country Cottage</h3>
+            <div class="property-card-location">📍 9 Meadow Lane, Greenfield</div>
+            <p class="property-card-description" style="display:none;">Idyllic countryside cottage with stone walls, garden, and stunning views of rolling hills.</p>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 3 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 2 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 1,800 sqft</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/townhouse.png" alt="Modern Townhouse">
+            <span class="property-badge badge-sale">For Sale</span>
+            <div class="property-price">
+              <div class="property-price-value">$720,000</div>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Urban Modern Townhouse</h3>
+            <div class="property-card-location">📍 33 Oak Street, Westside</div>
+            <p class="property-card-description" style="display:none;">Contemporary 3-story townhouse with rooftop terrace, smart home features, and private garage.</p>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 4 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 3 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 2,100 sqft</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/hero.png" alt="Family Home">
+            <span class="property-badge badge-rent">For Rent</span>
+            <div class="property-price">
+              <div class="property-price-value">$4,500</div>
+              <span class="property-price-period">/month</span>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Executive Family Home</h3>
+            <div class="property-card-location">📍 156 Elm Boulevard, Northgate</div>
+            <p class="property-card-description" style="display:none;">Spacious executive home with landscaped garden, home office, and entertainment area.</p>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 4 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 3 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 3,200 sqft</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination">
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">4</button>
+        <button class="page-btn">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">🏡</div>
+            <div class="nav-logo-text">Green<span>Leaf</span></div>
+          </a>
+          <p>Your trusted partner in finding the perfect property.</p>
+          <div class="footer-social">
+            <a href="#">📘</a><a href="#">📷</a><a href="#">🐦</a><a href="#">💼</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#">Buy a Property</a>
+          <a href="#">Sell a Property</a>
+          <a href="#">Rent a Property</a>
+          <a href="#">Property Valuation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="#">120 GreenLeaf Avenue</a>
+          <a href="#">+1 (555) 789-0123</a>
+          <a href="#">info@greenleaf.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 GreenLeaf Properties. All rights reserved.</p>
+        <p>WordPress Portfolio Project</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

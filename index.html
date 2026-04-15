@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GreenLeaf Properties — Find your dream home. Premium real estate listings, luxury properties, and expert guidance for buyers, sellers, and renters.">
+  <meta name="keywords" content="real estate, properties, homes, luxury, apartments, buy, rent">
+  <meta property="og:title" content="GreenLeaf Properties — Find Your Dream Home">
+  <meta property="og:description" content="Premium real estate listings and expert property services.">
+  <meta property="og:type" content="website">
+  <title>GreenLeaf Properties — Find Your Dream Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏡</div>
+        <div class="nav-logo-text">Green<span>Leaf</span></div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="property-detail.html">Listing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Get Started</a>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/images/hero.png" alt="Luxury modern home">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>Trusted by 5,000+ Families</span>
+        </div>
+        <h1 class="hero-title">
+          Find Your Perfect<br><span class="highlight">Dream Home</span>
+        </h1>
+        <p class="hero-description">
+          Discover premium properties tailored to your lifestyle. 
+          From luxury penthouses to charming country homes, we make 
+          finding your dream home effortless.
+        </p>
+        <div class="hero-buttons">
+          <a href="properties.html" class="btn btn-primary">Browse Properties</a>
+          <a href="contact.html" class="btn btn-outline">Talk to an Agent</a>
+        </div>
+      </div>
+      <div class="hero-search">
+        <div class="search-bar">
+          <div class="search-field">
+            <label>Location</label>
+            <select id="searchLocation">
+              <option>All Locations</option>
+              <option>Downtown</option>
+              <option>Suburbs</option>
+              <option>Countryside</option>
+              <option>Waterfront</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label>Property Type</label>
+            <select id="searchType">
+              <option>All Types</option>
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Penthouse</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label>Price Range</label>
+            <select id="searchPrice">
+              <option>Any Price</option>
+              <option>$100K - $300K</option>
+              <option>$300K - $600K</option>
+              <option>$600K - $1M</option>
+              <option>$1M+</option>
+            </select>
+          </div>
+          <button class="search-btn" id="searchBtn">Search →</button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="container">
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="2500">0</div>
+          <div class="hero-stat-label">Properties Listed</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="1800">0</div>
+          <div class="hero-stat-label">Happy Clients</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="15">0</div>
+          <div class="hero-stat-label">Years Experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="35">0</div>
+          <div class="hero-stat-label">Expert Agents</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PROPERTIES ========== -->
+  <section class="section featured" id="featured">
+    <div class="container">
+      <div class="featured-header reveal">
+        <div>
+          <div class="section-label">Featured Listings</div>
+          <h2 class="section-title">Handpicked Properties</h2>
+          <p class="section-subtitle">
+            Explore our curated selection of premium properties, 
+            each chosen for its exceptional quality and value.
+          </p>
+        </div>
+        <a href="properties.html" class="btn btn-outline btn-sm">View All Properties →</a>
+      </div>
+      <div class="property-grid reveal">
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/penthouse.png" alt="Skyline Penthouse">
+            <span class="property-badge badge-sale">For Sale</span>
+            <div class="property-price">
+              <div class="property-price-value">$1,250,000</div>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Skyline Penthouse Suite</h3>
+            <div class="property-card-location">📍 450 City Tower, Downtown</div>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 3 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 2 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 2,400 sqft</span>
+            </div>
+          </div>
+        </a>
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/villa.png" alt="Mediterranean Villa">
+            <span class="property-badge badge-featured">Featured</span>
+            <div class="property-price">
+              <div class="property-price-value">$2,850,000</div>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Mediterranean Luxury Villa</h3>
+            <div class="property-card-location">📍 78 Sunset Drive, Hillside</div>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 5 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 4 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 5,200 sqft</span>
+            </div>
+          </div>
+        </a>
+        <a href="property-detail.html" class="property-card">
+          <div class="property-card-image">
+            <img src="assets/images/modern-apt.png" alt="Modern Apartment">
+            <span class="property-badge badge-rent">For Rent</span>
+            <div class="property-price">
+              <div class="property-price-value">$3,200</div>
+              <span class="property-price-period">/month</span>
+            </div>
+          </div>
+          <div class="property-card-content">
+            <h3 class="property-card-title">Modern City Apartment</h3>
+            <div class="property-card-location">📍 12 Park Avenue, Central</div>
+            <div class="property-card-features">
+              <span class="feature-item"><span class="icon">🛏</span> 2 Beds</span>
+              <span class="feature-item"><span class="icon">🚿</span> 2 Baths</span>
+              <span class="feature-item"><span class="icon">📐</span> 1,100 sqft</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-label" style="justify-content:center;">Why Choose Us</div>
+        <h2 class="section-title">Expert Real Estate Services</h2>
+        <p class="section-subtitle" style="margin:0 auto;">
+          We provide comprehensive property solutions with personalized 
+          service at every step of your journey.
+        </p>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Property Search</h3>
+          <p>Advanced search tools to help you find the perfect property matching your criteria and budget.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💰</div>
+          <h3>Investment Advice</h3>
+          <p>Expert market analysis and investment guidance to maximize your real estate portfolio returns.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📋</div>
+          <h3>Property Management</h3>
+          <p>Full-service property management including tenant screening, maintenance, and rent collection.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔑</div>
+          <h3>Closing Support</h3>
+          <p>Seamless transaction support from offer to closing, with dedicated legal and financial assistance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-content reveal">
+        <div class="section-label" style="justify-content:center;">Ready to Move?</div>
+        <h2 class="section-title">Let's Find Your<br>Perfect Property</h2>
+        <p>
+          Whether you're buying your first home, selling a property, 
+          or looking for a rental, our expert agents are ready to help 
+          you every step of the way.
+        </p>
+        <div class="cta-buttons">
+          <a href="properties.html" class="btn btn-primary">Browse Properties</a>
+          <a href="contact.html" class="btn btn-outline">Contact an Agent</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <div class="section-label" style="justify-content:center;">Client Testimonials</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-grid reveal">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "GreenLeaf made our home-buying journey incredibly smooth. 
+            Their agent understood exactly what we were looking for and 
+            found us the perfect home within two weeks."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SM</div>
+            <div class="testimonial-info">
+              <h4>Sarah Mitchell</h4>
+              <p>First-Time Buyer</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "As a real estate investor, I've worked with many agencies. 
+            GreenLeaf's market insights and negotiation skills are 
+            unmatched. They've helped me grow my portfolio significantly."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DK</div>
+            <div class="testimonial-info">
+              <h4>David Kim</h4>
+              <p>Property Investor</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Selling our family home was emotional, but the GreenLeaf 
+            team handled everything with professionalism and care. We got 
+            above asking price in just 10 days on the market."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">ER</div>
+            <div class="testimonial-info">
+              <h4>Emma Rodriguez</h4>
+              <p>Home Seller</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">🏡</div>
+            <div class="nav-logo-text">Green<span>Leaf</span></div>
+          </a>
+          <p>
+            Your trusted partner in finding the perfect property. 
+            Premium listings, expert guidance, and seamless transactions.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#">Buy a Property</a>
+          <a href="#">Sell a Property</a>
+          <a href="#">Rent a Property</a>
+          <a href="#">Property Valuation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:14px;">
+            Subscribe for the latest listings and market insights.
+          </p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="Enter your email">
+            <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:4px;">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 GreenLeaf Properties. All rights reserved.</p>
+        <p>Designed as a <a href="#">WordPress Portfolio Project</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

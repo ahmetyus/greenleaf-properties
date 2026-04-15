@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact GreenLeaf Properties — Get in touch with our expert real estate agents. Schedule a consultation, request a property valuation, or ask us anything.">
+  <title>Contact Us — GreenLeaf Properties</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏡</div>
+        <div class="nav-logo-text">Green<span>Leaf</span></div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="property-detail.html">Listing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="nav-cta">Get Started</a>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb-list">
+        <a href="index.html">Home</a>
+        <span class="separator">›</span>
+        <span class="current">Contact</span>
+      </div>
+      <div class="page-header-content">
+        <div>
+          <h1 class="section-title" style="margin-bottom:8px;">Get In Touch</h1>
+          <p class="section-subtitle">We'd love to hear from you. Reach out and let us help you find your dream property.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="section" style="padding-top:40px;">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="reveal">
+          <div class="section-label">Contact Information</div>
+          <h2 class="section-title" style="font-size: 1.8rem;">Let's Start a Conversation</h2>
+          <p style="color:var(--text-secondary);margin-bottom:12px;font-size:0.95rem;line-height:1.8;">
+            Whether you're looking to buy, sell, or rent a property, our team 
+            of experienced agents is ready to assist you. Schedule a free 
+            consultation or simply drop us a message.
+          </p>
+
+          <div class="contact-info-cards">
+            <div class="contact-info-card">
+              <div class="icon">📍</div>
+              <h4>Visit Us</h4>
+              <p>120 GreenLeaf Avenue<br>Downtown District, NY 10001</p>
+            </div>
+            <div class="contact-info-card">
+              <div class="icon">📞</div>
+              <h4>Call Us</h4>
+              <p>+1 (555) 789-0123<br>Mon–Fri: 9AM–6PM</p>
+            </div>
+            <div class="contact-info-card">
+              <div class="icon">✉️</div>
+              <h4>Email Us</h4>
+              <p>info@greenleaf.com<br>sales@greenleaf.com</p>
+            </div>
+            <div class="contact-info-card">
+              <div class="icon">💬</div>
+              <h4>Live Chat</h4>
+              <p>Available 24/7<br>Average response: 2 min</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form reveal">
+          <h2>Send Us a Message</h2>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Doe" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" required>
+                <option value="">Select a topic...</option>
+                <option value="buy">I want to buy a property</option>
+                <option value="sell">I want to sell my property</option>
+                <option value="rent">I'm looking to rent</option>
+                <option value="valuation">I need a property valuation</option>
+                <option value="general">General inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell us about your property needs, budget, and any specific requirements..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-container reveal">
+        <span>
+          <span class="map-pin">📍</span>
+          120 GreenLeaf Avenue, Downtown District, NY 10001
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq-section" style="padding-top:0;">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-label" style="justify-content:center;">Common Questions</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item active">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>How do I schedule a property viewing?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              You can schedule a viewing by clicking the "Schedule a Viewing" button on any 
+              property listing page, calling our office at +1 (555) 789-0123, or filling out 
+              the contact form above. Our agents typically respond within 2 hours during business 
+              hours, and we can arrange viewings at your convenience, including weekends.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>What documents do I need to buy a property?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Typically, you'll need proof of identity (passport or driver's license), proof 
+              of income (pay stubs, tax returns), bank statements, a mortgage pre-approval 
+              letter, and proof of funds for the down payment. Our agents will guide you 
+              through the complete documentation process.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Do you offer property management services?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes! Our property management services include tenant screening, rent collection, 
+              maintenance coordination, and regular property inspections. We handle everything 
+              so you can enjoy passive income without the hassle of day-to-day management.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>How is the property valuation done?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Our certified appraisers conduct comprehensive property valuations considering 
+              market comparables, location, condition, improvements, and current market trends. 
+              We provide a detailed report within 3-5 business days. Initial consultations are 
+              free of charge.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>What areas do you cover?</span>
+            <span class="toggle">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              GreenLeaf Properties operates across the greater metropolitan area including 
+              Downtown, Midtown, Uptown, the suburbs, waterfront communities, and select 
+              countryside locations. We're continuously expanding our coverage to serve more 
+              communities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-content reveal">
+        <div class="section-label" style="justify-content:center;">Still Have Questions?</div>
+        <h2 class="section-title">We're Here to Help</h2>
+        <p>
+          Our friendly team is always ready to assist you. 
+          Don't hesitate to reach out — no question is too small.
+        </p>
+        <div class="cta-buttons">
+          <a href="tel:+15557890123" class="btn btn-primary">📞 Call Now</a>
+          <a href="properties.html" class="btn btn-outline">Browse Properties</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">🏡</div>
+            <div class="nav-logo-text">Green<span>Leaf</span></div>
+          </a>
+          <p>Your trusted partner in finding the perfect property.</p>
+          <div class="footer-social">
+            <a href="#">📘</a><a href="#">📷</a><a href="#">🐦</a><a href="#">💼</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a><a href="properties.html">Properties</a>
+          <a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#">Buy a Property</a><a href="#">Sell a Property</a>
+          <a href="#">Rent a Property</a><a href="#">Valuation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="#">120 GreenLeaf Avenue</a>
+          <a href="#">+1 (555) 789-0123</a>
+          <a href="#">info@greenleaf.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 GreenLeaf Properties. All rights reserved.</p>
+        <p>WordPress Portfolio Project</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
